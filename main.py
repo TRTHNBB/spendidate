@@ -1,2 +1,2 @@
 def main():
-    print("Checker stinks!!!")
+    print("Checker smells!!!")
